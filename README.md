@@ -1,0 +1,1 @@
+# https-remix-ambasel-vocational-training-app-701538119521.us-west1.run.app
